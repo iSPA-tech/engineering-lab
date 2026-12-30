@@ -1,0 +1,28 @@
+name: Question
+description: Ask about a concept, a lab or how this repository works.
+title: "[Question] "
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: textarea
+    id: thinking
+    attributes:
+      label: What do you think so far?
+      description: A wrong guess is welcome. It shows where the explanation should start.
+  - type: input
+    id: location
+    attributes:
+      label: Related page or lab
+      placeholder: SE-001
+  - type: checkboxes
+    id: spoiler
+    attributes:
+      label: Open labs
+      options:
+        - label: If my question contains an answer to an open lab, I put it inside a collapsed details block.
+          required: true

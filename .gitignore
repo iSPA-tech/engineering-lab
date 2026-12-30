@@ -1,0 +1,24 @@
+# Operating system and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Dependencies and caches
+vendor/
+node_modules/
+.phpunit.cache/
+.phpunit.result.cache
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Private learning records never belong in this repository
+engineering-journal/
+journal/
+*.private.md

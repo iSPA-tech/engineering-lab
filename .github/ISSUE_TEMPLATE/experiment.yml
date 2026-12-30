@@ -1,0 +1,47 @@
+name: Experiment
+description: Propose an experiment, or report the result of running one.
+title: "[Experiment] "
+labels: ["experiment"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is this?
+      options:
+        - A proposal for a new experiment
+        - My result from an existing experiment
+    validations:
+      required: true
+  - type: input
+    id: topic
+    attributes:
+      label: Curriculum ID
+      description: See ROADMAP.md.
+      placeholder: SE-009
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+    validations:
+      required: true
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis
+      description: What do you expect, and which result would prove you wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Method
+      description: What changes, what is measured and what stays fixed. Include the commands if you have them.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Observed result
+      description: Leave this empty for a proposal. Otherwise paste the raw output and describe your environment.

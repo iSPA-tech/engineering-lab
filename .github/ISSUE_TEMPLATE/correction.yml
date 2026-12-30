@@ -1,0 +1,43 @@
+name: Correction
+description: Something here is wrong, incomplete or cannot be reproduced.
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Finding a mistake is one of the most useful things you can do here.
+        Please report private information or credentials by email instead, as described in SECURITY.md.
+  - type: input
+    id: location
+    attributes:
+      label: Where is it?
+      description: A file, a link or a lab ID.
+      placeholder: docs/evidence-policy.md
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What does it say now?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong with it?
+      description: If the answer belongs to an open lab, put it inside a collapsed details block.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: How do you know?
+      description: A source, a command with its output, a counterexample or your reasoning. Say which of these it is.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Only needed when you ran something. Operating system, CPU architecture and versions.
