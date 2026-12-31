@@ -1,6 +1,6 @@
 # 03 Concurrency
 
-What changes when two things happen at the same time?
+This group covers what can go wrong when several operations overlap in time, and the ways to keep the result correct.
 
 [Back to the roadmap](../../ROADMAP.md)
 
@@ -8,7 +8,7 @@ What changes when two things happen at the same time?
 
 | ID | Topic | Guiding question |
 |---|---|---|
-| SE-009 | Race Conditions and Atomicity | Which steps must not be interrupted, and by whom? |
+| SE-009 | Race Conditions and Atomicity | Which steps must take effect as a single step, and what can interfere between them? |
 | SE-010 | Locking and Deadlocks | What does a lock protect, and what does it cost? |
 | SE-011 | Idempotency | What happens if the same request arrives twice? |
 | SE-012 | Distributed Locks and Fencing Tokens | What if the lock holder is paused and does not know it lost the lock? |
@@ -31,7 +31,7 @@ Critical sections, compare-and-swap, lock ordering, leases, retries, linearizabi
 
 ## Proposed experiments
 
-These are ideas, not finished designs.
+These are early ideas. Each one still needs a proper design.
 
 - SE-009: increment one counter from many processes and measure how many updates are lost.
 - SE-010: create a deadlock on demand with two sessions, then change one thing at a time until it stops.
@@ -40,5 +40,5 @@ These are ideas, not finished designs.
 
 ## Expected competencies
 
-After this group, a learner should be able to look at code that is correct for one user, describe an interleaving that breaks
-it, reproduce that interleaving, and justify the choice of protection.
+After this group, a learner should be able to look at code that is correct for one user, describe an interleaving that
+breaks it, reproduce that interleaving, and justify the choice of protection.

@@ -1,6 +1,7 @@
 # 04 Distributed Systems
 
-How do you build something dependable from machines that cannot fully trust the network between them?
+This group covers how to build a dependable system from machines that can fail separately and that communicate over an
+unreliable network.
 
 [Back to the roadmap](../../ROADMAP.md)
 
@@ -31,7 +32,7 @@ Replication lag, quorums, logical clocks, consensus, message ordering, compensat
 
 ## Proposed experiments
 
-These are ideas, not finished designs.
+These are early ideas. Each one still needs a proper design.
 
 - SE-013: read from a delayed replica and record which guarantees a client loses.
 - SE-014: stop a consumer at different points around the acknowledgement and count lost and repeated messages.
@@ -40,5 +41,5 @@ These are ideas, not finished designs.
 
 ## Expected competencies
 
-After this group, a learner should be able to list the ways in which a remote call can fail, say what each side believes after
-each failure, and design a recovery that is safe to run more than once.
+After this group, a learner should be able to list the ways in which a remote call can fail, say what each side believes
+after each failure, and design a recovery that is safe to run more than once.

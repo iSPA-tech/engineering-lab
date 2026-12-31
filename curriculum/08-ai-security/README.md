@@ -1,6 +1,7 @@
 # 08 AI Engineering and Security
 
-How do you give a system, or an AI agent, enough access to be useful and not enough to do harm?
+This group covers how to control what users, services and AI agents are allowed to do, and how to evaluate systems that
+contain a model.
 
 [Back to the roadmap](../../ROADMAP.md)
 
@@ -31,7 +32,8 @@ Least privilege, confused deputy, audit logs, human approval, test-set contamina
 
 ## Proposed experiments
 
-These are ideas, not finished designs. Security experiments run only against local systems built for the lab.
+These are early ideas. Each one still needs a proper design. Security experiments run only against local systems built
+for the lab.
 
 - SE-029: build a small application with an authorization gap, then find it with a systematic test instead of by reading.
 - SE-030: move one decision from the model to code and compare the failure cases.
@@ -40,5 +42,5 @@ These are ideas, not finished designs. Security experiments run only against loc
 
 ## Expected competencies
 
-After this group, a learner should be able to design access rules that can be tested, evaluate an AI feature without fooling
-themselves, and state which actions an agent must never take alone.
+After this group, a learner should be able to design access rules that can be tested, evaluate an AI feature without
+misleading themselves, and state which actions an agent must never take alone.

@@ -1,6 +1,6 @@
 # 07 Software Architecture
 
-Which decisions will be expensive to change, and how do you make them carefully?
+This group covers the structure of software systems, in particular the decisions that are expensive to change later.
 
 [Back to the roadmap](../../ROADMAP.md)
 
@@ -31,7 +31,7 @@ Coupling and cohesion, information hiding, bounded contexts, dependency directio
 
 ## Proposed experiments
 
-These are ideas, not finished designs.
+These are early ideas. Each one still needs a proper design.
 
 - SE-025: apply the same change request to two versions of a small program and compare what had to be touched.
 - SE-026: give one written requirement to several readers and compare the models that they produce.
@@ -40,5 +40,5 @@ These are ideas, not finished designs.
 
 ## Expected competencies
 
-After this group, a learner should be able to explain why a system is shaped the way it is, propose a change with its costs, and
-write an architecture decision that a reader can disagree with precisely.
+After this group, a learner should be able to explain why a system is shaped the way it is, propose a change with its
+costs, and write an architecture decision that a reader can disagree with precisely.

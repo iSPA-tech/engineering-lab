@@ -1,7 +1,7 @@
 # Session handoff
 
-Lessons can stretch over many sessions and more than one AI instructor. This page explains how a new instructor continues
-without starting again, and without inventing what happened before.
+Lessons can stretch over many sessions and more than one AI instructor. This page explains how a new instructor can
+continue from the right place, without inventing what happened before.
 
 All names, paths and data on this page are invented for illustration.
 
@@ -34,13 +34,13 @@ Read these in order:
 1. **[AGENTS.md](../AGENTS.md).** Your role and the rules that you cannot relax.
 2. **Learner profile.** Background, language and preferences. Self-assessment is not proven competency.
 3. **Current learning state.** Which lesson, which status, and what the next action is.
-4. **Current lesson.** The lab's `README.md`, `problem.md` and `questions.md`, then the session file with the learner's answers, if
-   there are any.
+4. **Current lesson.** The lab's `README.md`, `problem.md` and `questions.md`, then the session file with the learner's
+   answers, if there are any.
 5. **Relevant memories.** Search by project and lesson ID. Treat them as notes that may be out of date.
 6. **Outstanding review items.** Reviews that are due, open questions, and corrections nobody has followed up.
 
-Then tell the learner, in a few lines, what you understood: the current lesson, what was already answered, and what you propose to
-do next. Let the learner correct you before you continue.
+Then tell the learner, in a few lines, what you understood: the current lesson, what was already answered, and what you
+propose to do next. Let the learner correct you before you continue.
 
 If you cannot open one of these sources, say which one. Do not fill the gap with a guess.
 
@@ -60,8 +60,9 @@ Tell me where we stopped and what you could not read. Do not answer the lesson's
 
 ## Ending a session
 
-Fill in [templates/session.md](../templates/session.md) and [templates/session-handoff.md](../templates/session-handoff.md), then
-update the current state. A handoff needs to contain:
+Fill in [templates/session.md](../templates/session.md) and
+[templates/session-handoff.md](../templates/session-handoff.md), then update the current state. A handoff needs to
+contain:
 
 - what the learner answered, and what is still unanswered;
 - what was demonstrated, and what was only discussed;

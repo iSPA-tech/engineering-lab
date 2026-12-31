@@ -2,16 +2,15 @@
 
 [Tiếng Việt](ROADMAP.vi.md)
 
-This is the list of topics I intend to study: 36 topics in nine groups. It is not a list of things I have mastered, and it
-has no deadline.
+The roadmap has 36 topics in nine groups. These are the topics I plan to study. There is no deadline.
 
 ## How to read it
 
 - The IDs are stable. A topic keeps its ID even if the order of study changes.
 - The groups build on each other roughly from top to bottom. Each overview lists its prerequisites, so you can start
   elsewhere if you already have them.
-- Only the overviews exist for topics marked `planned`. A lesson is written when its turn comes, because the questions depend
-  on what the previous lessons revealed.
+- Only the overviews exist for topics marked `planned`. A lesson is written when its turn comes, because the questions
+  depend on what the previous lessons revealed.
 
 | Status | Meaning |
 |---|---|
@@ -21,7 +20,7 @@ has no deadline.
 | `awaiting_review` | The learner's work is finished and needs a review or a delayed retest. |
 | `completed` | The work was reviewed, and its evidence and corrections are recorded. |
 
-"Completed" describes the record. It does not mean that nothing in it can be wrong.
+A `completed` topic can still be corrected later.
 
 ## 01 Software Correctness
 

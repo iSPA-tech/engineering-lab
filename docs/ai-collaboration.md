@@ -1,7 +1,7 @@
 # AI collaboration
 
-AI takes part in this project as an instructor, an engineer, a reviewer and an editor. This page explains where the limits are
-and how AI involvement is disclosed. The binding rules for agents are in [AGENTS.md](../AGENTS.md).
+AI takes part in this project as an instructor, an engineer, a reviewer and an editor. This page explains where the
+limits are and how AI involvement is disclosed. The binding rules for agents are in [AGENTS.md](../AGENTS.md).
 
 ## Who does what
 
@@ -24,8 +24,8 @@ State AI involvement where the reader needs it:
 - **Pull requests** have a section for it.
 - **Corrections** say whether the mistake came from a person or an AI.
 
-The repository itself: the initial structure, documents, templates and scripts were prepared by an AI agent from the author's
-written brief.
+The initial structure, documents, templates and scripts of this repository were prepared by an AI agent from a brief
+that the author provided. AI agents also edited the documents later, at the author's request.
 
 ## Working with an AI instructor
 
@@ -35,7 +35,7 @@ For the learner:
 - Ask for the smallest hint that lets you continue.
 - Ask "how do you know?" and expect a source, a derivation or an experiment.
 - When an answer sounds convincing, look for the case in which it fails.
-- Say when you are guessing. A correct guess hides a gap.
+- Say when you are guessing. A correct guess can hide a gap.
 
 For the instructor: see [the role description](../AGENTS.md#role-instructor).
 
@@ -60,11 +60,11 @@ Asking another AI may produce a new argument or a counterexample. It does not se
 | Fluent explanations that are wrong | Require a source or an experiment for important claims |
 | The learner recognizes an explanation and believes that they understand it | Ask for an explanation from memory, later, without notes |
 | AI finishes the exercise | Learning Labs protect the core implementation, and open labs have no published solution |
-| AI agrees too easily | A reviewer is asked for counterexamples, not for an opinion |
+| AI agrees too easily | The reviewer is asked to look for counterexamples |
 | AI reports work that it did not do | Reports separate what was read, run and inferred, and commands can be run again |
 | Private information leaks through context | Private records stay outside the repository, and every publication is checked |
 
 ## Tools
 
-The process does not depend on a specific vendor or model. When the behavior of a model matters to a result, record its name, version
-and date, because the same name may behave differently later.
+The process does not depend on a specific vendor or model. When the behavior of a model matters to a result, record its
+name, version and date, because the same name may behave differently later.

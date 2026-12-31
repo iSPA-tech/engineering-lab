@@ -1,6 +1,6 @@
 # 06 Computer Science Foundations
 
-What is happening underneath the framework, the runtime and the container?
+This group covers what happens below the framework, the language runtime and the container.
 
 [Back to the roadmap](../../ROADMAP.md)
 
@@ -33,7 +33,7 @@ File descriptors, page cache, copy-on-write, congestion control, cache locality,
 
 ## Proposed experiments
 
-These are ideas, not finished designs.
+These are early ideas. Each one still needs a proper design.
 
 - SE-021: compare many processes with many threads on the same workload and observe context switches.
 - SE-022: follow a PHP script's memory use while it reads a large file in different ways.
@@ -42,5 +42,5 @@ These are ideas, not finished designs.
 
 ## Expected competencies
 
-After this group, a learner should be able to form an explanation for a performance or resource problem at the right layer, and
-choose a measurement that can prove that explanation wrong.
+After this group, a learner should be able to form an explanation for a performance or resource problem at the right
+layer, and choose a measurement that can prove that explanation wrong.

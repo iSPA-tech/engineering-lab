@@ -11,13 +11,13 @@ results_verified: false
 
 [Tiếng Việt](README.vi.md)
 
-A warehouse keeps four numbers about one product. Orders, cancellations, payments and returns change them, sometimes at the same
-time. How do you know that the numbers are correct?
+A warehouse keeps four numbers about one product. Orders, cancellations, payments and returns change them, sometimes at
+the same time. How do you know that the numbers are correct?
 
 ## Before you start
 
 - Lab type: [Learning Lab](../../docs/learning-method.md#learning-lab). The reasoning and the core implementation are yours.
-- Prerequisites: none beyond basic programming. The topic name is all the terminology you get for now.
+- Prerequisites: basic programming. You do not need to know the terminology of this topic yet.
 - Tools: paper is enough. PHP is optional at this stage.
 
 ## What to do
@@ -25,9 +25,10 @@ time. How do you know that the numbers are correct?
 1. Read [the problem](problem.md).
 2. Answer [the five questions](questions.md) in writing. Do it before you search, ask an AI or read a discussion.
 3. For each answer, note how sure you are and what you are assuming.
-4. Only then discuss it. An instructor will challenge your answers before explaining anything.
+4. Only then discuss it with an instructor, who can be a person or an AI. The instructor should challenge your answers
+   before explaining anything.
 
-A wrong or incomplete answer is a good starting point. An answer copied from somewhere else is not.
+Wrong and incomplete answers are useful, because they show where the discussion should start.
 
 ## Starter
 
@@ -35,7 +36,7 @@ A wrong or incomplete answer is a good starting point. An answer copied from som
 make lab LAB=SE-001
 ```
 
-This prints the status block and runs `starter/main.php`, which contains the initial record from the problem and nothing else. It
+This prints the status block and runs `starter/main.php`, which contains the record from the problem and nothing else. It
 does not suggest a design. You may change it, replace it, or use another language.
 
 ## Files
@@ -44,12 +45,12 @@ does not suggest a design. You may change it, replace it, or use another languag
 |---|---|
 | [problem.md](problem.md) | The situation, the numbers and the operations |
 | [questions.md](questions.md) | Five questions |
-| [starter/main.php](starter/main.php) | The initial record as a PHP array |
+| [starter/main.php](starter/main.php) | The record from the problem, as a PHP array |
 
 ## Status
 
-The author of this repository has not answered the questions yet. No solution, implementation or experiment has been published, and
-there are no results. The experiment will be designed after the first attempt.
+The author of this repository has not answered the questions yet. No solution, implementation or experiment has been
+published, and there are no results. The experiment will be designed after the first attempt.
 
-Please do not post answers in public without a spoiler block. [CONTRIBUTING.md](../../CONTRIBUTING.md#open-labs-please-do-not-post-answers)
-shows how.
+Please do not post answers in public without a spoiler block.
+[CONTRIBUTING.md](../../CONTRIBUTING.md#open-labs-please-do-not-post-answers) shows how.

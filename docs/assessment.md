@@ -1,16 +1,16 @@
 # Assessment
 
-An assessment here answers one question: what can the learner do now, with how much help, and how do we know?
+An assessment records what the learner can do now, how much help was involved, and which evidence supports that judgment.
 
-It uses two separate scales. One describes knowledge, the other describes AI assistance. They are independent: a learner can
-explain a topic very well (L2) while all the code was written by AI (A4), and can write working code alone (A0) without being
-able to explain why it works.
+It uses two separate scales. One describes knowledge, the other describes AI assistance. They are independent: a learner
+can explain a topic very well (L2) while all the code was written by AI (A4), and can write working code alone (A0)
+without being able to explain why it works.
 
 ## Knowledge levels
 
-| Level | Name | The learner can | Typical evidence |
+| Level | Name | What the learner can do | Typical evidence |
 |---|---|---|---|
-| L0 | Unknown | Not say what it is, or has not been assessed yet | None |
+| L0 | Unknown | Not yet able to say what it is, or not assessed yet | None |
 | L1 | Awareness | Recognize the concept and say what it is for | Names it in a relevant situation |
 | L2 | Explanation | Explain how and why it works, without notes | An explanation that survives follow-up questions |
 | L3 | Application | Use it correctly in a familiar kind of problem | Working result, with the choices justified |
@@ -34,12 +34,12 @@ If the level changed during the work, record the highest level that affected the
 ## Rules
 
 1. **Write both values together,** for example `L3 / A1`. A knowledge level without an assistance level is incomplete.
-2. **Code written by AI is not evidence of the learner's ability to implement.** At A2, only the learner's own part counts. At A3
-   it can show analysis and review skill. At A4 it shows nothing about implementation.
+2. **Code written by AI is not evidence of the learner's ability to implement.** At A2, only the learner's own part
+   counts. At A3 it can show analysis and review skill. At A4 it shows nothing about implementation.
 3. **Assess one topic at a time.** Skill in one topic is not evidence for a neighboring topic.
-4. **Record what was observed** before the level. Another person should be able to disagree with the level by looking at the same
-   evidence.
-5. **Self-assessment is recorded separately** and labelled as such.
+4. **Record what was observed** before the level. Another person should be able to disagree with the level by looking at
+   the same evidence.
+5. **Self-assessment is recorded separately** and labeled as such.
 6. **Not assessed is a valid state.** Write "not assessed" rather than guessing. L0 with evidence and "not assessed" are
    different things.
 7. **Levels can go down.** A failed delayed review is new evidence.
@@ -68,5 +68,5 @@ that, as described in [the publication policy](publication-policy.md).
 
 ## Limits of this scale
 
-The levels are a shared vocabulary, not a measurement. Two assessors may disagree, and an AI assessor may be too generous.
-When a level matters, ask a second person to look at the evidence without seeing the first level.
+The levels are a shared vocabulary. They are not a measurement. Two assessors may disagree, and an AI assessor
+may be too generous. When a level matters, ask a second person to look at the evidence without seeing the first level.

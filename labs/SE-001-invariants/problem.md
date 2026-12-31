@@ -4,7 +4,7 @@
 
 ## Situation
 
-A warehouse initially contains 100 units of product A. At this moment, the system holds this record:
+A warehouse initially contained 100 units of product A. The system currently holds this record:
 
 | Field | Value |
 |---|---:|

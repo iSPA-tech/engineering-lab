@@ -2,8 +2,8 @@
 
 This page describes how a lesson works, for the learner and for whoever is teaching it, human or AI.
 
-The order matters. A lesson that starts with the definition teaches the definition. A lesson that starts with a problem shows
-what the learner already believes, and that is where the useful corrections are.
+The order matters. When a lesson starts with a problem, the learner's own reasoning becomes visible before a definition
+can influence it. The rest of the lesson can then address the gaps that this reasoning shows.
 
 ## The process
 
@@ -25,9 +25,10 @@ what the learner already believes, and that is where the useful corrections are.
 | 14. Record corrections | Mistakes by the learner and by the instructor. | [correction](../templates/correction.md) |
 | 15. Review after a delay | The learner explains the idea again without notes. | Date and result of the review |
 
-Steps 3 to 7 usually repeat. If step 13 fails, go back to the step where the gap is; the lesson has not failed.
+Steps 3 to 7 usually repeat. If the learner cannot do step 13 yet, return to the step where the gap is. This is a normal
+part of a lesson.
 
-A lesson can stop at any step. Its status then says so, and nobody marks it as completed to make the list look better.
+A lesson can stop at any step. Its status must then make clear that it is unfinished. Do not mark it as completed.
 
 ## The methods behind it
 
@@ -41,9 +42,9 @@ A lesson can stop at any step. Its status then says so, and nobody marks it as c
 | Feynman Technique | The learner explains the idea in plain language to somebody who does not know it, and marks where the explanation breaks. |
 | Spaced Repetition | Reviews are spread out over time, with longer gaps after success and shorter gaps after failure. |
 
-Sources are listed in [the references](../references/README.md#learning-methods). Retrieval practice and spacing have solid
-experimental support. The Feynman Technique is a popular name for explaining something simply; treat it as a practical habit,
-not as a research result.
+Sources are listed in [the references](../references/README.md#learning-methods). Retrieval practice and spacing have
+solid experimental support. The Feynman Technique is a popular name for explaining something simply; treat it as a
+practical habit, not as a research result.
 
 ## Two kinds of lab
 
@@ -74,12 +75,13 @@ One topic may need both. Keep them in separate folders, so that nobody mistakes 
 
 ## Review schedule
 
-A common starting point is to review after 2 days, 1 week, 3 weeks and 2 months. These intervals are a convenience, not a law:
-shorten them after a failed review and lengthen them after an easy one.
+A common starting point is to review after 2 days, 1 week, 3 weeks and 2 months. These intervals are only a convenient
+default: shorten them after a failed review and lengthen them after an easy one.
 
 A review is a question answered from memory. Rereading the notes does not count.
 
 ## When the instructor is wrong
 
-It will happen. The instructor says so clearly, records the mistake with the [correction template](../templates/correction.md),
-and checks which earlier conclusions depended on it.
+Instructors make mistakes too, whether they are human or AI. When that happens, the instructor says so clearly, records
+the mistake with the [correction template](../templates/correction.md), and checks which earlier conclusions depended on
+it.

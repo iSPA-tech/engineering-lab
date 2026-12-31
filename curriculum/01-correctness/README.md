@@ -1,6 +1,7 @@
 # 01 Software Correctness
 
-What does it mean for software to be correct, and how would you know?
+This group covers how to state what correct behavior means for a piece of software, and how to check that the software
+behaves that way.
 
 [Back to the roadmap](../../ROADMAP.md)
 
@@ -31,7 +32,8 @@ Preconditions and postconditions, data validation, type systems, property-based 
 
 ## Proposed experiments
 
-These are ideas, not finished designs. The experiment for SE-001 is chosen after the learner's first attempt.
+These are early ideas. Each one still needs a proper design. The experiment for SE-001 is chosen after the learner's
+first attempt.
 
 - SE-002: generate random sequences of events for a small workflow and record which illegal states are reachable.
 - SE-003: break one side of a contract on purpose and compare where the failure becomes visible, with and without checks.
@@ -39,5 +41,5 @@ These are ideas, not finished designs. The experiment for SE-001 is chosen after
 
 ## Expected competencies
 
-After this group, a learner should be able to examine an unfamiliar feature, state what correct means for it, find a sequence
-of events that would break it, and write a test that fails for the right reason.
+After this group, a learner should be able to examine an unfamiliar feature, state what correct means for it, find a
+sequence of events that would break it, and write a test that fails for the right reason.

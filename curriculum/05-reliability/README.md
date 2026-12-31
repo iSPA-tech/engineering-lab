@@ -1,6 +1,7 @@
 # 05 Reliability Engineering
 
-How does a system behave on its worst day, and who notices first?
+This group covers how systems fail while they are in use, how those failures are detected, and how their effects are
+limited.
 
 [Back to the roadmap](../../ROADMAP.md)
 
@@ -11,7 +12,7 @@ How does a system behave on its worst day, and who notices first?
 | SE-017 | Failure Management | What fails, how is it noticed and who acts? |
 | SE-018 | Resilience Patterns | When does a retry help, and when does it make things worse? |
 | SE-019 | Observability and Service Objectives | Can you explain a problem that you did not predict? |
-| SE-020 | Chaos Engineering | How do you test a belief about failure safely? |
+| SE-020 | Chaos Engineering | How do you safely test an assumption about how a system fails? |
 
 ## Learning objectives
 
@@ -31,7 +32,7 @@ Error budgets, tail latency, load shedding, graceful degradation, blameless post
 
 ## Proposed experiments
 
-These are ideas, not finished designs. They run in local, disposable environments only.
+These are early ideas. Each one still needs a proper design. They run in local, disposable environments only.
 
 - SE-017: take one failure and compare how long it takes to detect it with three different signals.
 - SE-018: put a slow dependency behind different retry policies and measure the load that reaches it.

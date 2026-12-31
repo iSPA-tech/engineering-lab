@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-// SE-001 starter: the initial record from problem.md and nothing else.
+// SE-001 starter: the record from problem.md and nothing else.
 // There is no design here to keep. Change, replace or delete anything in this folder.
 
 $inventory = [

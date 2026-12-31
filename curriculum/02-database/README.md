@@ -1,6 +1,7 @@
 # 02 Database Engineering
 
-What does the database do with your data between the query and the disk?
+This group covers what a relational database does with data between the query and the disk, and what it guarantees along
+the way.
 
 [Back to the roadmap](../../ROADMAP.md)
 
@@ -31,7 +32,8 @@ Pages and buffer pools, write-ahead logging, multiversion concurrency control, c
 
 ## Proposed experiments
 
-These are ideas, not finished designs. Labs that need a database are expected to use MySQL 8.4 in a disposable container.
+These are early ideas. Each one still needs a proper design. Labs that need a database are expected to use MySQL 8.4 in
+a disposable container.
 
 - SE-005: compare the insert time and size of the same table with sequential and random primary keys.
 - SE-006: kill the database process at different moments and check what survived, under different durability settings.
