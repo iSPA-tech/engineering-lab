@@ -1,59 +1,67 @@
-# Philosophy
+# Learning philosophy
 
 [Tiếng Việt](PHILOSOPHY.vi.md)
 
-> I'm not afraid of people knowing that I'm wrong. I'm afraid of not knowing where I'm wrong.
+This page explains how I approach self-study in iSPA Engineering Lab. The project's motto is "Learn by questioning. Build by
+experimenting. Grow by sharing."
 
-## Where this comes from
+## Learning from work
 
-I am a self-taught programmer. I started in November 2011, with an academic background in biology rather than computer
-science.
+I have been teaching myself programming since November 2011. Before that I studied biology. Most of my experience comes
+from building and running real software systems, including iSPA CMS and iSPA Element.
 
-This lab is my attempt to put what I know in order: to find out which parts are solid, which parts only look solid, and
-which parts are missing.
+Along the way I learned to use some concepts without fully understanding the principles behind them or where they stop
+working. This project is how I organize what I already know and study the missing parts in more depth.
 
-## Being wrong is information
+## Understanding principles
 
-A mistake that you know about can be fixed. A mistake that you do not know about keeps making decisions for you.
+Knowing how to implement a solution is often enough to get the work done. To choose between several solutions, you also
+need to know why each one works, under which conditions it can fail, and what it costs.
 
-That is why corrections stay in this repository. A page that quietly changes from wrong to right teaches less than a page
-that shows what was believed, what contradicted it and what changed.
+For that reason, the learner studies the cause of the problem in every lesson, together with the alternatives and the
+limits of each one. Later technical decisions then have a better basis.
 
-This applies to me, to the AI instructor and to everybody who contributes.
+## Experience and theory
 
-## Evidence before confidence
+Lessons start from real-world problems, because a concept is easier to understand once you have met the problem it
+solves. Theory and terminology come later, to explain and name what the learner has just seen.
 
-> Never promote an assumption to a fact without evidence.
+Experience is a good source of hypotheses, but it is not sufficient evidence. A solution that works well in one project
+may not suit another one with different data, load and constraints.
 
-Experience is a good source of hypotheses. It is a weak proof, because one project shows what happened once, under
-conditions that nobody wrote down.
+## Experiments and evidence
 
-So every conclusion here should say what supports it, how it was checked, where it was checked and what is still unknown.
-"I do not know yet" is a complete sentence.
+The general rule of this project is never to treat an assumption as a fact without evidence. Every conclusion should say
+what it is based on, how it was checked, in which environment, and what is still unclear.
 
-## How we work
+Experiments are recorded in enough detail for someone else to run them again. Results that contradict the hypothesis are
+kept too, together with what was learned from them. Later evidence can replace an earlier conclusion.
 
-- **Real-world engineering problems.** A concept is easier to understand when you have met the problem that it solves.
-- **First-principles reasoning.** Ask what must be true, and build up from there, before you reach for a familiar pattern.
-- **Socratic questioning.** A good question shows a gap that an explanation would have covered up.
-- **Reproducible experiments.** If another person cannot run it, it is a story. Stories are welcome, but they are not
-  results.
-- **Independent verification.** The person who made a claim is the person least likely to see what is wrong with it.
-- **Learning from mistakes.** Failed experiments are kept, together with what they taught.
-- **Public knowledge sharing.** Explaining something to strangers shows how well you understand it.
-- **Continuous improvement.** Conclusions have a date. Later evidence can replace them.
+## Review and corrections
 
-## What AI is for
+I'm not afraid of people knowing that I'm wrong. I'm afraid of not knowing where I'm wrong. So I welcome
+criticism of the reasoning, the experiments and the conclusions in this project.
 
-AI is an instructor to argue with, an assistant for the setup work and a reviewer who does not get tired. It is not a
-replacement for thinking, and it is not an authority. When an AI explanation and an experiment disagree, look at the
-experiment first, and then check whether the experiment was right.
+When something important is corrected, the repository keeps the original claim, the evidence against it and what was
+changed. This applies to me, to AI and to every contributor.
 
-## What this is not
+## Using AI
 
-It is not a course written by an expert, a certificate or a collection of best practices to copy. The roadmap is a list of
-topics to study, not a list of topics I have mastered.
+I use AI regularly, both at work and for learning. In this project it asks questions, challenges arguments, helps to set
+up experiments and edits documents. In a Learning Lab, the reasoning and the core implementation are still the learner's
+own work.
 
-## In one line
+Answers from AI have to be checked like any other source. When an AI explanation and an experiment disagree, look at the
+experimental result first, and then check whether the experiment was done correctly. The specific rules are in
+[docs/ai-collaboration.md](docs/ai-collaboration.md).
 
-> Learn by questioning. Build by experimenting. Grow by sharing.
+## Learning in public
+
+I share the process so that people with the same interests can use it and discuss it. Writing something down so that
+others can follow it is also practice in explaining, and it shows the writer which parts are still unclear.
+
+## Scope
+
+This repository is a record of learning, so parts of it may be wrong. It is not a course written by an expert, a
+certificate or a set of best practices to apply as they are. The roadmap lists topics to study. It does not mean that I
+already know them well.

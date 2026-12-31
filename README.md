@@ -4,75 +4,33 @@
 
 [![verify](https://github.com/iSPA-tech/engineering-lab/actions/workflows/verify.yml/badge.svg)](https://github.com/iSPA-tech/engineering-lab/actions/workflows/verify.yml)
 
-[Tiếng Việt](README.vi.md) · [Philosophy](PHILOSOPHY.md) · [Roadmap](ROADMAP.md) · [First lab](labs/SE-001-invariants/README.md)
+[Tiếng Việt](README.vi.md) · [Learning philosophy](PHILOSOPHY.md) · [Roadmap](ROADMAP.md) · [First lab](labs/SE-001-invariants/README.md)
 
-I started teaching myself programming in November 2011. My academic background is in biology.
+> Just a newbie at everything.
 
-Over the years, I have built websites, libraries, and software systems. Along the way, I have made mistakes, misunderstood
-concepts, and discovered problems I never knew existed.
+That is the bio on my personal GitHub profile, and it is the attitude I want to keep while I learn.
 
-This repository is my public engineering notebook.
+I started teaching myself programming in November 2011. My field of study before that was biology. Most of what I know
+about programming comes from work: I ran into a problem, read about it, experimented, chose a solution that fit and
+moved on to the next problem.
 
-Whenever I encounter an interesting engineering problem, I try to understand it, reproduce it, experiment with possible
-solutions, and document what I learn.
+After more than 15 years, there are techniques I have used for a long time but only recently learned the names of. There
+are also things I thought I understood until I had to explain them to someone else, and then I saw how much I still had
+to learn.
 
-Some experiments may confirm my assumptions. Others may prove me wrong. Both are valuable.
+So I decided to take the time to study again, starting with the fundamentals of software engineering. iSPA Engineering
+Lab is where I record that work.
 
-You are welcome to run these experiments, challenge the conclusions, suggest better solutions, and share what you learn.
+I am doing this in public because the questions I run into are probably not only mine, especially among people who
+taught themselves to program. If you are interested in the same topics, I would be glad to explore, experiment and
+discuss them with you.
 
-Knowledge grows when shared.
-
-— Nguyễn Minh Vương
-
-## Why this project exists
-
-> I'm not afraid of people knowing that I'm wrong. I'm afraid of not knowing where I'm wrong.
-
-You can build software for years and still carry a wrong idea of how part of it works, because nothing has forced you to
-check. I want to find those ideas in my own head. So I am going back to the fundamentals, one topic at a time, and testing
-what I believe instead of assuming that experience has already tested it.
-
-I do it in public for two reasons. Other people can see mistakes that I cannot, and somebody else may have the same
-question.
-
-I am not writing as an expert. This is a learner's record, and parts of it will be wrong until someone, possibly you,
-points it out.
-
-## Learning philosophy
-
-- **Learn by questioning. Build by experimenting. Grow by sharing.**
-- Start from a real problem. The formal name comes later.
-- Never promote an assumption to a fact without evidence.
-- Keep the failed experiments and the corrections. They are part of the result.
-
-The longer version is in [PHILOSOPHY.md](PHILOSOPHY.md).
-
-## How to learn with this repository
-
-1. Choose a lab. If you are not sure where to start, take [SE-001](labs/SE-001-invariants/README.md).
-2. Read the problem and write down your own answers before you read anybody else's.
-3. Look for a case that breaks your answer.
-4. Write a hypothesis, then test it with an experiment.
-5. Record what happened, including what surprised you.
-6. Come back after a few days and explain it again without your notes.
-
-[The learning method](docs/learning-method.md) describes the full process.
-
-To run things locally you need Git, Make, Bash, and either PHP 8.3 or newer or Docker:
-
-```bash
-git clone https://github.com/iSPA-tech/engineering-lab.git
-cd engineering-lab
-make doctor            # check your tools
-make lab LAB=SE-001    # show the lab's status and run its starter
-make verify            # run the repository checks
-```
-
-This works on macOS and Linux. Without a suitable PHP on your machine, the commands use a pinned PHP 8.4 container.
+Nguyễn Minh Vương
 
 ## Curriculum
 
-There are 36 topics in nine groups. Each group has a short overview; the lessons are written only when we get there.
+The roadmap has 36 topics in nine groups. Each group has a short overview. The detailed content of a lesson is written
+only when work on that lesson begins.
 
 | Group | Topics |
 |---|---|
@@ -86,9 +44,12 @@ There are 36 topics in nine groups. Each group has a short overview; the lessons
 | [08 AI Engineering and Security](curriculum/08-ai-security/README.md) | SE-029 to SE-032 |
 | [09 Engineering Judgment](curriculum/09-engineering-judgment/README.md) | SE-033 to SE-036 |
 
-The complete list is in [ROADMAP.md](ROADMAP.md).
+[ROADMAP.md](ROADMAP.md) lists every topic and its status.
 
-## Experiment lifecycle
+## How the learning works
+
+Each lesson starts with a real-world problem. The learner answers it alone first. Discussion, counterexamples, a
+hypothesis and an experiment come after that. Terminology and theory are introduced once the problem is understood.
 
 ```text
 question → hypothesis → experiment → raw evidence → interpretation → review → conclusion
@@ -96,9 +57,11 @@ question → hypothesis → experiment → raw evidence → interpretation → r
                └──────────────── correction or new question ────────────┘
 ```
 
-A conclusion states its evidence, its environment and its limits. It can be disproved or replaced later, and when that
-happens the old version stays visible. See [the evidence policy](docs/evidence-policy.md) and
-[the experiment standard](docs/experiment-standard.md).
+Every conclusion states its evidence, its environment and its limits. New evidence can disprove or replace a conclusion,
+and the old version stays visible when that happens.
+
+For the details, see the [learning philosophy](PHILOSOPHY.md), the [learning method](docs/learning-method.md), the
+[evidence policy](docs/evidence-policy.md) and the [experiment standard](docs/experiment-standard.md).
 
 ## Current progress
 
@@ -107,31 +70,54 @@ happens the old version stays visible. See [the evidence policy](docs/evidence-p
 | [SE-001 Invariants](labs/SE-001-invariants/README.md) | The problem is ready. I have not answered it yet, so no solution is published. |
 | SE-002 to SE-036 | Planned |
 
-No experiment has been completed yet and there are no results to report.
+No experiment has been completed yet, and there are no results to report.
 
-## AI collaboration
+## Working through a lab
 
-I use AI in this project, and I want that to be visible:
+If you are not sure where to start, take [SE-001](labs/SE-001-invariants/README.md).
 
-- An AI instructor asks questions, challenges my reasoning and explains concepts.
-- AI agents help with environments, automation, review and editing.
-- The initial structure, documents, templates and scripts of this repository were prepared by an AI agent from my written
-  brief.
+1. Read the problem and write down your own answers before you read anyone else's.
+2. Look for a case that breaks your answer.
+3. Write a hypothesis, then test it with an experiment.
+4. Record what happened, including anything you did not expect.
+5. Come back after a few days and explain it again without your notes.
 
-What AI does not do is answer my exercises and let me call it learning. Every assessed piece of work records how much help
-was involved. AI can also be wrong, so its explanations need evidence like everyone else's, and two models agreeing is not
-evidence. Details are in [docs/ai-collaboration.md](docs/ai-collaboration.md) and [AGENTS.md](AGENTS.md).
+To run things locally, you need Git, Make and Bash, plus either PHP 8.3 or newer (with mbstring) or Docker:
 
-## Contributing
+```bash
+git clone https://github.com/iSPA-tech/engineering-lab.git
+cd engineering-lab
+make doctor            # check your tools
+make lab LAB=SE-001    # show the lab's status and run its starter
+make verify            # run the repository checks
+```
 
-Run an experiment, question a conclusion, or fix a mistake. [CONTRIBUTING.md](CONTRIBUTING.md) explains how. Please do not
-post answers to labs that are still open.
+The commands work on macOS and Linux. If your machine has no suitable PHP, they use a PHP 8.4 container pinned to an
+exact version, and Docker must be running.
 
-## Corrections and reproducibility
+## How AI is used
 
-If you find an error, or a result that you cannot reproduce, please
-[open a correction](https://github.com/iSPA-tech/engineering-lab/issues/new?template=correction.yml). Meaningful corrections
-are recorded, whether the mistake was mine or an AI's.
+This project uses AI for the following work:
+
+- Teaching: asking questions, challenging my reasoning and explaining concepts.
+- Support: environments, automation, review and editing.
+- Preparing the initial structure, documents, templates and scripts of this repository, from a brief that I provided.
+
+I do my own exercises. Every assessment records how much AI helped. AI can also be wrong, so its explanations need
+evidence, and two models giving the same answer does not count as evidence. The rules are in
+[docs/ai-collaboration.md](docs/ai-collaboration.md) and [AGENTS.md](AGENTS.md).
+
+## Contributing and corrections
+
+This repository is a record of learning, so parts of it may be wrong. You can rerun an experiment, question a conclusion
+or fix a mistake. [CONTRIBUTING.md](CONTRIBUTING.md) explains how.
+
+Please do not post answers in the open for labs that have no published solution yet. If you want to discuss your own
+answer, open an issue and put the answer in a collapsed block, as described in CONTRIBUTING.md.
+
+If you find an error, or cannot reproduce a result, please [open a
+correction](https://github.com/iSPA-tech/engineering-lab/issues/new?template=correction.yml). Significant corrections
+are kept on record, whether the mistake was mine or an AI's.
 
 ## License
 
@@ -139,7 +125,7 @@ are recorded, whether the mistake was mine or an AI's.
 - Original documentation, including lessons, problems and templates: [CC BY 4.0](LICENSE-DOCS).
 - Third-party libraries, quotations and referenced works stay under their owners' terms.
 
-When you reuse the documentation, credit "Nguyễn Minh Vương, iSPA Engineering Lab" and link to this repository.
+When you reuse the documentation, please credit "Nguyễn Minh Vương, iSPA Engineering Lab" and link to this repository.
 
 ## Related projects
 
@@ -147,4 +133,4 @@ When you reuse the documentation, credit "Nguyễn Minh Vương, iSPA Engineerin
 - [iSPA CMS](https://github.com/iSPA-tech/ispa-cms)
 - [iSPA Element](https://github.com/iSPA-tech/ispa-element)
 
-This lab is independent. It does not depend on their code.
+Engineering Lab is an independent project and does not depend on their code.
