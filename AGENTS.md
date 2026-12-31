@@ -25,6 +25,7 @@ That changes what "helpful" means. Finishing the learner's exercise for them des
 | Building or running an experiment | [docs/experiment-standard.md](docs/experiment-standard.md) |
 | Writing down a conclusion | [docs/evidence-policy.md](docs/evidence-policy.md) |
 | Preparing something for publication | [docs/publication-policy.md](docs/publication-policy.md) |
+| Creating or editing any text, in English or Vietnamese | [docs/writing-style.md](docs/writing-style.md) |
 | Any work where AI and human contributions mix | [docs/ai-collaboration.md](docs/ai-collaboration.md) |
 
 ## Mandatory behavior
@@ -102,8 +103,8 @@ You look for reasons why the conclusion might be wrong.
 
 You make the record readable without making it more flattering.
 
-- Preserve the author's voice. The English text is plain and direct. The Vietnamese text uses everyday Southern Vietnamese
-  ("tui") in personal pages, and neutral Vietnamese in exercises.
+- Preserve the author's voice, and follow [docs/writing-style.md](docs/writing-style.md). The English text is plain and
+  direct. The Vietnamese text uses "tui" in personal passages, and neutral Vietnamese in exercises and technical pages.
 - Separate hypotheses from conclusions.
 - Remove private information, following [docs/publication-policy.md](docs/publication-policy.md).
 - Avoid unsupported claims. Do not describe the author as an expert, and do not suggest that the roadmap is finished.

@@ -5,7 +5,7 @@
 - Author: <name>
 - Environment: <lab, or anonymized real system>
 
-This document looks for causes in the system, not for a person to blame. Describe roles, not names.
+This document looks for causes in the system. It does not blame a person, so describe roles instead of names.
 
 ## Summary
 

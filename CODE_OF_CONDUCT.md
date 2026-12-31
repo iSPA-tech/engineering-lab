@@ -3,7 +3,7 @@
 Everyone who takes part in iSPA Engineering Lab, in issues, pull requests, discussions and any other project space, follows
 the [Contributor Covenant, version 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/).
 
-This project depends on people being able to say "I was wrong". So, in addition:
+Corrections are a normal part of this project, so these rules apply as well:
 
 - Challenge the claim, not the person who made it.
 - Never mock a mistake, a basic question or somebody's English.

@@ -32,7 +32,7 @@ Do not use this template to decide an open exercise on the learner's behalf.
 ## Consequences
 
 - Better: <what improves>
-- Worse: <what gets harder. There is always something.>
+- Worse: <what becomes harder or more expensive>
 
 ## When to look at this again
 

@@ -1,7 +1,6 @@
 # Contributing
 
-Thank you for reading closely enough to want to change something. Corrections are the most useful contribution to this
-repository.
+Thank you for your interest in contributing. Corrections are the most useful contribution to this repository.
 
 ## Ways to help
 
@@ -11,7 +10,7 @@ repository.
 - **Propose an experiment** with a question and a hypothesis that could turn out to be wrong.
 - **Ask a question.** If a page confused you, the page may be the problem.
 
-You do not need to be senior to correct something here. Evidence counts, titles do not.
+Anyone can correct something here, whatever their level of experience. What matters is the evidence.
 
 ## Open labs: please do not post answers
 
@@ -33,8 +32,9 @@ Your answer here.
 
 1. Fork the repository and create a branch.
 2. Make one change per pull request.
-3. If the page has a Vietnamese version (`.vi.md`), update both. If you do not write Vietnamese, say so in the pull request
-   and the maintainer will do that part.
+3. If the page has a Vietnamese version (`.vi.md`), update both. If you do not write Vietnamese, say so in the pull
+   request and the maintainer will do that part. The [writing style](docs/writing-style.md) covers the tone and the
+   terminology of both languages.
 4. Run the checks:
 
    ```bash
@@ -47,12 +47,12 @@ Your answer here.
 ## What a claim needs
 
 Follow [docs/evidence-policy.md](docs/evidence-policy.md). In short: say what you claim, how you checked it, in which
-environment, and what you are still unsure about. "I think" is fine as long as it is labelled as a hypothesis.
+environment, and what you are still unsure about. "I think" is fine as long as it is labeled as a hypothesis.
 
 ## Using AI
 
 AI assistance is allowed and must be disclosed. Say which parts were produced with AI, and which parts you checked yourself
-and how. Output that nobody checked is not a contribution. Agents must follow [AGENTS.md](AGENTS.md).
+and how. Do not submit output that nobody has checked. Agents must follow [AGENTS.md](AGENTS.md).
 
 ## Licensing of contributions
 

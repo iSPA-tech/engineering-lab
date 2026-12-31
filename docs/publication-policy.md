@@ -34,8 +34,8 @@ Use [templates/case-study.md](../templates/case-study.md).
 ## Before every publication
 
 - [ ] I read every changed file, not only the summary of the change.
-- [ ] `make verify` passes. It looks for home directory paths and unexpected email addresses, and scans for secrets when Gitleaks
-      is installed.
+- [ ] `make verify` passes. It looks for home directory paths and unexpected email addresses, and scans for secrets when
+  Gitleaks is installed.
 - [ ] The Git author email is one that I am willing to make public.
 - [ ] Commit messages contain nothing from the lists above.
 - [ ] Every claim has a status and evidence, as described in [the evidence policy](evidence-policy.md).
@@ -47,23 +47,24 @@ Automated checks find patterns. They do not understand context, so they do not r
 
 ## Two languages
 
-English is the primary language. The project's main pages and the lab exercises also have a Vietnamese version, stored next to the
-original with the extension `.vi.md`.
+English is the primary language. The project's main pages and the lab exercises also have a Vietnamese version, stored
+next to the original with the extension `.vi.md`.
 
 - Both versions must say the same thing, and they change in the same commit.
-- Vietnamese is written for Vietnamese readers. It is not a word-by-word translation.
+- Vietnamese is written for Vietnamese readers. It is not a word-by-word translation. The [writing
+  style](writing-style.md) covers the tone and the terminology of both languages.
 - IDs, status values, file names and commands are not translated.
 - If a translation is behind, say so at the top of the page.
 
 ## Corrections
 
-Do not hide a correction. Follow
-[the evidence policy](evidence-policy.md#changing-a-conclusion): mark the old conclusion, link the correction and keep the history.
+Do not hide a correction. Follow [the evidence policy](evidence-policy.md#changing-a-conclusion): mark the old
+conclusion, link the correction and keep the history.
 
 The exception is private information. Remove it immediately, treat any exposed credential as compromised and replace it, and
 describe the event without repeating the content.
 
 ## Licenses
 
-Original code is MIT and original documentation is CC BY 4.0. Third-party material keeps its own license, and is marked where it
-appears.
+Original code is MIT and original documentation is CC BY 4.0. Third-party material keeps its own license, and is marked
+where it appears.

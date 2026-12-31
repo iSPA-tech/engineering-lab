@@ -10,7 +10,7 @@
 
 ## Where it works
 
-<Most misconceptions are right in some cases. Describe them.>
+<The cases in which this belief gives a correct result, if there are any.>
 
 ## Where it breaks
 

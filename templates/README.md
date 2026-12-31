@@ -1,7 +1,8 @@
 # Templates
 
-Copy a template to the place where you need it, then replace every `<...>` and delete the sections that do not apply. Sections
-marked *required* stay, even when the honest content is "unknown".
+Copy a template to the place where you need it, then replace every `<...>` and delete the sections that do not apply. If
+a section applies but you do not know what to write, keep it and write "unknown". The [writing
+style](../docs/writing-style.md) describes the tone for each type of document.
 
 | Template | Use it to |
 |---|---|

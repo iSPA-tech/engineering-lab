@@ -44,4 +44,4 @@
 
 - [ ] No customer, employer, colleague or product can be identified.
 - [ ] No internal names, addresses, code or data remain.
-- [ ] Invented numbers are labelled as invented.
+- [ ] Invented numbers are labeled as invented.
